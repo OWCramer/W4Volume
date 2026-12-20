@@ -1,0 +1,3 @@
+# Build output (publish W4Volume.exe as a GitHub release asset instead)
+*.exe
+*.pdb
